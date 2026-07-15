@@ -81,7 +81,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
                 <h3>📞 Need Immediate Assistance?</h3>
                 <p>Our team is available to answer any questions:</p>
                 <ul>
-                    <li>📧 Email: bestabaidullahbutt@gmail.com</li>
+                    <li>📧 Email: mfarazamir7@gmail.com</li>
                     <li>📱 Phone: +92 (311) 1715499</li>
                     <li>💬 Live Chat: Available on our website</li>
                 </ul>
@@ -134,7 +134,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
             
             <div class="contact-card">
                 <h3>🚀 Immediate Support</h3>
-                <p><strong>📧 Email:</strong> bestabaidullahbutt@gmail.com</p>
+                <p><strong>📧 Email:</strong> mfarazamir7@gmail.com</p>
                 <p><strong>📱 Phone:</strong> +92 (311) 1715499</p>
                 <p><strong>💬 Live Chat:</strong> Available 24/7 on our website</p>
                 <p><strong>⏰ Response Time:</strong> Within 2 hours during business hours</p>
@@ -143,8 +143,8 @@ export const emailTemplates: Record<string, EmailTemplate> = {
             <div class="contact-card">
                 <h3>📅 Schedule a Meeting</h3>
                 <p>Book a consultation that fits your schedule:</p>
-                <a href="https://calendly.com/bestabaidullahbutt/consultation" class="button">Book Free Consultation</a>
-                <a href="https://calendly.com/bestabaidullahbutt/technical-deep-dive" class="button">Technical Deep Dive</a>
+                <a href="https://calendly.com/mfarazamir7/consultation" class="button">Book Free Consultation</a>
+                <a href="https://calendly.com/mfarazamir7/technical-deep-dive" class="button">Technical Deep Dive</a>
             </div>
             
             <h3>🌍 Global Offices</h3>
@@ -181,7 +181,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
             <div class="contact-card">
                 <h3>🎯 What's Your Next Step?</h3>
                 <p>Choose the option that works best for you:</p>
-                <a href="mailto:bestabaidullahbutt@gmail.com?subject=Project Inquiry" class="button">Send Email</a>
+                <a href="mailto:mfarazamir7@gmail.com?subject=Project Inquiry" class="button">Send Email</a>
                 <a href="tel:+923111715499" class="button">Call Now</a>
                 <a href="https://abaidabbott.com/chat" class="button">Start Live Chat</a>
             </div>
@@ -229,7 +229,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
                 <h3>🆓 Free Consultation (30 minutes)</h3>
                 <p><strong>Perfect for:</strong> Initial project discussion, service overview, basic questions</p>
                 <p><strong>What we'll cover:</strong> Your project goals, our services, next steps</p>
-                <a href="https://calendly.com/bestabaidullahbutt/free-consultation?utm_source=email&utm_campaign=chatbot" class="button">
+                <a href="https://calendly.com/mfarazamir7/free-consultation?utm_source=email&utm_campaign=chatbot" class="button">
                     Book Free Consultation →
                 </a>
             </div>
@@ -238,7 +238,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
                 <h3>🔧 Technical Deep Dive (60 minutes)</h3>
                 <p><strong>Perfect for:</strong> Detailed technical requirements, architecture planning, complex projects</p>
                 <p><strong>What we'll cover:</strong> Technical specifications, timeline, resource planning</p>
-                <a href="https://calendly.com/bestabaidullahbutt/technical-deep-dive?utm_source=email&utm_campaign=chatbot" class="button">
+                <a href="https://calendly.com/mfarazamir7/technical-deep-dive?utm_source=email&utm_campaign=chatbot" class="button">
                     Book Technical Session →
                 </a>
             </div>
@@ -247,7 +247,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
                 <h3>💼 Executive Briefing (45 minutes)</h3>
                 <p><strong>Perfect for:</strong> Strategic planning, budget discussions, stakeholder alignment</p>
                 <p><strong>What we'll cover:</strong> Business impact, ROI, strategic roadmap</p>
-                <a href="https://calendly.com/bestabaidullahbutt/executive-briefing?utm_source=email&utm_campaign=chatbot" class="button">
+                <a href="https://calendly.com/mfarazamir7/executive-briefing?utm_source=email&utm_campaign=chatbot" class="button">
                     Book Executive Meeting →
                 </a>
             </div>
@@ -380,14 +380,14 @@ export const emailTemplates: Record<string, EmailTemplate> = {
             <p>Let's discuss how we can help transform your business:</p>
             
             <div style="text-align: center; margin: 30px 0;">
-                <a href="https://calendly.com/bestabaidullahbutt/consultation" class="button">Schedule Free Consultation</a>
+                <a href="https://calendly.com/mfarazamir7/consultation" class="button">Schedule Free Consultation</a>
                 <a href="https://abaidabbott.com/quote" class="button">Get Project Quote</a>
-                <a href="mailto:bestabaidullahbutt@gmail.com" class="button">Send Email</a>
+                <a href="mailto:mfarazamir7@gmail.com" class="button">Send Email</a>
             </div>
             
             <p style="text-align: center; margin-top: 30px;">
                 <strong>Contact Information:</strong><br>
-                📧 bestabaidullahbutt@gmail.com<br>
+                📧 mfarazamir7@gmail.com<br>
                 📱 +92 (311) 1715499<br>
                 🌐 www.abaidabbott.verce.app
             </p>

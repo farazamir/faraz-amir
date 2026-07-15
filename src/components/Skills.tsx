@@ -83,7 +83,7 @@ const Skills: React.FC = () => {
                         Technical Expertise
                     </h2>
                     <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
-                        Full-stack development with cutting-edge AI/ML integration and modern cloud technologies
+                        Modern full-stack development with MERN architecture, AI agents, RAG orchestration, and cloud-native delivery.
                     </p>
                 </div>
                 

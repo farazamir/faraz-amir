@@ -27,7 +27,7 @@ const Hero: React.FC = () => {
                             className="mb-6"
                         >
                             <span className="inline-block px-4 py-2 bg-gray-900 dark:bg-gray-100 text-gray-100 dark:text-gray-900 rounded-full text-sm font-medium tracking-wide">
-                                Full-Stack Developer & AI Engineer
+                                Full-Stack Developer • MERN • AI Agents
                             </span>
                         </motion.div>
 
@@ -39,7 +39,7 @@ const Hero: React.FC = () => {
                         >
                             Hi, I'm{' '}
                             <span className="bg-gradient-to-r from-gray-900 to-gray-600 dark:from-gray-100 dark:to-gray-400 bg-clip-text text-transparent">
-                                Abaid Ullah
+                                Faraz Amir
                             </span>
                         </motion.h1>
 
@@ -49,11 +49,11 @@ const Hero: React.FC = () => {
                             transition={{ duration: 0.8, delay: 0.4 }}
                             className="mb-8 text-lg md:text-xl text-gray-600 dark:text-gray-300 leading-relaxed max-w-2xl"
                         >
-                            Crafting intelligent solutions with{' '}
+                            I build modern web apps, intelligent agents, and RAG-powered experiences with{' '}
+                            <span className="font-semibold text-gray-900 dark:text-gray-100">MERN</span>,{' '}
                             <span className="font-semibold text-gray-900 dark:text-gray-100">Python</span>,{' '}
-                            <span className="font-semibold text-gray-900 dark:text-gray-100">MERN Stack</span>,{' '}
-                            <span className="font-semibold text-gray-900 dark:text-gray-100">React Native</span>, and{' '}
-                            <span className="font-semibold text-gray-900 dark:text-gray-100">AI/ML</span> technologies
+                            <span className="font-semibold text-gray-900 dark:text-gray-100">AI agents</span>, and{' '}
+                            <span className="font-semibold text-gray-900 dark:text-gray-100">RAG orchestration</span>.
                         </motion.p>
 
                         <motion.div
@@ -113,7 +113,7 @@ const Hero: React.FC = () => {
                     className="w-full md:w-1/2 mt-12 md:mt-0 flex justify-center relative"
                 >
                     <img
-                        src={"./abaid-ullah.jpg"}
+                        src={"./faraz-2.png"}
                         alt="Abaid Abbott"
                         className="rounded-full w-full h-full object-cover"
                     />
@@ -137,8 +137,8 @@ const ImageComponent: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-r from-gray-800 via-gray-700 to-gray-900 dark:from-gray-200 dark:via-gray-300 dark:to-gray-100 rounded-full p-1">
                     <div className="w-full h-full bg-gray-50 dark:bg-gray-900 rounded-full p-2">
                         <img
-                            src={"./abaid-ullah.jpg"}
-                            alt="Abaid Abbott"
+                            src={"./faraz-2.png"}
+                            alt="Faraz Amir"
                             className="rounded-full w-full h-full object-cover"
                         />
                     </div>

@@ -68,7 +68,7 @@ const quickActions = [
 
 const predefinedResponses = {
   greeting: [
-    "Hello! I'm Abaid, your AI assistant. How can I help you today?",
+    "Hello! I'm Faraz, your AI assistant. How can I help you today?",
     "Hi there! Welcome to my portfolio. What can I assist you with?",
     "Greetings! I'm here to help you with any questions about our services.",
   ],
@@ -83,7 +83,7 @@ const predefinedResponses = {
       "We provide cybersecurity solutions including penetration testing, security audits, and compliance consulting. What security concerns do you have?",
   },
   contact:
-    "You can reach us through multiple channels:\n📧 Email: bestabaidullahbutt@gmail.com\n📞 Phone: +92 (311) 1715499\n💬 Live Chat: Right here!\n📅 Schedule: Book a consultation\n\nWould you like me to help you with any of these options?",
+    "You can reach me through multiple channels:\n📧 Email: mfarazamir7@gmail.com\n🌐 GitHub: github.com/faraz-amir\n💼 LinkedIn: linkedin.com/in/faz-ee\n💬 Live Chat: Right here!\n\nWould you like me to help you with any of these options?",
   quote:
     "I'd be happy to help you get a project quote! To provide an accurate estimate, I'll need some details:\n\n1. What type of project? (Web, Mobile, AI, etc.)\n2. Project scope and timeline\n3. Your budget range\n4. Any specific requirements\n\nShould I send you our detailed project form via email?",
 }
@@ -104,7 +104,7 @@ export default function Chatbot() {
     },
   })
   const [showCalendly, setShowCalendly] = useState(false)
-  const calendlyURL = "https://calendly.com/bestabaidullahbutt"
+  const calendlyURL = "https://calendly.com/"
 
   const messagesEndRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLInputElement>(null)
@@ -251,7 +251,7 @@ export default function Chatbot() {
             {
               type: "email",
               label: "Company Brochure",
-              data: { subject: "abaidabbott Expereience information ", template: "brochure" },
+              data: { subject: "Faraz Amir experience information", template: "brochure" },
             },
             {
               type: "email",
@@ -337,7 +337,7 @@ export default function Chatbot() {
     }
   }
   const handleEmailAction = async (emailData: any) => {
-    const userEmail = state.context.userEmail || "abaidullahbuttcs@gmail.com" // fallback if missing
+    const userEmail = state.context.userEmail || "mfarazamir7@gmail.com" // fallback if missing
     setState((prev) => ({ ...prev, isTyping: true }))
 
     try {
@@ -484,7 +484,7 @@ export default function Chatbot() {
               <Bot className="w-6 h-6 text-black" />
             </div>
             <div>
-              <h3 className="text-white font-semibold">Abaid AI</h3>
+              <h3 className="text-white font-semibold">Faraz AI</h3>
               <div className="flex items-center space-x-1">
                 <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
                 <span className="text-xs text-gray-400">Online</span>
@@ -512,8 +512,8 @@ export default function Chatbot() {
 
               <div className="text-center py-8">
                 <Sparkles className="w-12 h-12 text-[#0f2658] mx-auto mb-4" />
-                <h4 className="text-white font-medium mb-2">Welcome to Abaid AI!</h4>
-                <p className="text-gray-400 text-sm">I'm here to help you with abaidabbott services and inquiries.</p>
+                <h4 className="text-white font-medium mb-2">Welcome to Faraz AI!</h4>
+                <p className="text-gray-400 text-sm">I'm here to help with full-stack, AI agents, and RAG solutions.</p>
               </div>
 
               <input
@@ -685,7 +685,7 @@ export default function Chatbot() {
                     </button>
                   </div>
 
-                  <div className="mt-2 text-xs text-gray-500 text-center">Powered by Abaid AI • Secure & Private</div>
+                  <div className="mt-2 text-xs text-gray-500 text-center">Powered by Faraz AI • Secure & Private</div>
                 </div>}
 
               </>

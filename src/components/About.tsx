@@ -29,7 +29,7 @@ const About: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed"
           >
-            Full-stack developer and AI engineer passionate about creating intelligent, scalable solutions
+            Full-stack engineer building scalable MERN applications, AI agents, and RAG-powered systems with a clear focus on product impact.
           </motion.p>
         </div>
         

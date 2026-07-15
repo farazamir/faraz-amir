@@ -33,7 +33,7 @@ const Contact: React.FC = () => {
   //   // Assuming all fields are valid, construct the mailto link
   //   const subject = 'Message from Contact Form';
   //   const body = `Name: ${formData.name}%0D%0AEmail: ${formData.email}%0D%0AMessage: ${formData.message}`;
-  //   const mailToLink = `mailto:bestabaidullahbutt@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  //   const mailToLink = `mailto:mfarazamir7@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
   //   // Redirect to mail client
   //   window.location.href = mailToLink;
@@ -70,25 +70,25 @@ const Contact: React.FC = () => {
               <div className='bg-gray-900 dark:bg-gray-100 rounded-xl shadow-lg p-4'>
                 <FaEnvelope size={24} className="text-gray-100 dark:text-gray-900" />
               </div>
-              <a href="mailto:bestabaidullahbutt@gmail.com" className="text-lg hover:text-gray-700 dark:hover:text-gray-300 transition-colors">bestabaidullahbutt@gmail.com</a>
+              <a href="mailto:mfarazamir7@gmail.com" className="text-lg hover:text-gray-700 dark:hover:text-gray-300 transition-colors">mfarazamir7@gmail.com</a>
             </div>
             <div className="flex items-center space-x-4">
               <div className='bg-gray-900 dark:bg-gray-100 rounded-xl shadow-lg p-4'>
                 <FaGithub size={24} className="text-gray-100 dark:text-gray-900" />
               </div>
-              <a href="https://github.com/abaidabbott" className="text-lg hover:text-gray-700 dark:hover:text-gray-300 transition-colors">github.com/abaidabbott</a>
+              <a href="https://github.com/faraz-amir" className="text-lg hover:text-gray-700 dark:hover:text-gray-300 transition-colors">github.com/faraz-amir</a>
             </div>
             <div className="flex items-center space-x-4">
               <div className='bg-gray-900 dark:bg-gray-100 rounded-xl shadow-lg p-4'>
                 <Linkedin size={24} className="text-gray-100 dark:text-gray-900" />
               </div>
-              <a href="https://linkedin.com/in/abaidabbott" className="text-lg hover:text-gray-700 dark:hover:text-gray-300 transition-colors">linkedin.com/in/abaidabbott</a>
+              <a href="https://linkedin.com/in/faz-ee" className="text-lg hover:text-gray-700 dark:hover:text-gray-300 transition-colors">linkedin.com/in/faz-ee</a>
             </div>
             <div className="flex items-center space-x-4">
               <div className='bg-gray-900 dark:bg-gray-100 rounded-xl shadow-lg p-4'>
                 <TbClockHour4 size={24} className="text-gray-100 dark:text-gray-900" />
               </div>
-              <span className="text-lg">Monday - Friday | 12pm - 2am</span>
+              <span className="text-lg">Available globally | Usually replies within 24 hours</span>
             </div>
           </div>
 
