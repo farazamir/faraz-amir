@@ -307,7 +307,7 @@ export const emailTemplates: Record<string, EmailTemplate> = {
 <body>
     <div class="container">
         <div class="header">
-            <h1>🚀 Abaid Abbott</h1>
+            <h1>🚀 Faraz Amir</h1>
             <p>Driving Tomorrow's Possibilities</p>
         </div>
         

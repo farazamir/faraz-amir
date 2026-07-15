@@ -114,7 +114,7 @@ const Hero: React.FC = () => {
                 >
                     <img
                         src={"./faraz-2.png"}
-                        alt="Abaid Abbott"
+                        alt="Faraz Amir"
                         className="rounded-full w-full h-full object-cover"
                     />
                 </motion.div> */}
